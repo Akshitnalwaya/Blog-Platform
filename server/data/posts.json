@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "Getting Started with Node.js",
+    "content": "Node.js is a powerful JavaScript runtime built on Chrome's V8 engine. It allows developers to build scalable network applications using JavaScript on the server-side.\n\nIn this post, we'll explore the basics of Node.js and why it has become so popular among developers.\n\n## Why Node.js?\n\n1. **JavaScript Everywhere**: Use the same language for both frontend and backend\n2. **Non-blocking I/O**: Efficient handling of concurrent requests\n3. **NPM Ecosystem**: Access to millions of packages\n4. **Active Community**: Extensive support and resources\n\nNode.js is perfect for building APIs, real-time applications, and microservices.",
+    "author": "Admin",
+    "createdAt": "2024-01-15T10:00:00.000Z",
+    "updatedAt": "2024-01-15T10:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Building REST APIs with Express.js",
+    "content": "Express.js is a minimal and flexible Node.js web application framework that provides a robust set of features for building web and mobile applications.\n\n## Key Features\n\n- **Routing**: Define routes for different HTTP methods\n- **Middleware**: Process requests before they reach route handlers\n- **Template Engines**: Support for various view engines\n- **Static Files**: Serve static assets easily\n\n## Example Route\n\n```javascript\napp.get('/api/users', (req, res) => {\n  res.json({ users: [] });\n});\n```\n\nExpress makes it easy to build scalable APIs with clean, maintainable code.",
+    "author": "Admin",
+    "createdAt": "2024-01-20T14:30:00.000Z",
+    "updatedAt": "2024-01-20T14:30:00.000Z"
+  },
+  {
+    "id": "3",
+    "title": "Understanding MVC Architecture",
+    "content": "MVC (Model-View-Controller) is a software design pattern that separates an application into three main components.\n\n## Components\n\n### Model\nThe Model represents the data and business logic. It manages data, logic, and rules of the application.\n\n### View\nThe View is responsible for displaying data to the user. It presents the model's data in a user-friendly format.\n\n### Controller\nThe Controller acts as an intermediary between Model and View. It handles user input and updates the model accordingly.\n\n## Benefits\n\n- **Separation of Concerns**: Each component has a specific responsibility\n- **Maintainability**: Easier to modify and test individual components\n- **Reusability**: Components can be reused across different parts of the application",
+    "author": "Admin",
+    "createdAt": "2024-02-01T09:15:00.000Z",
+    "updatedAt": "2024-02-01T09:15:00.000Z"
+  }
+]
