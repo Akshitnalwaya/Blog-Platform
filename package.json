@@ -1,0 +1,23 @@
+{
+  "name": "blog-website",
+  "version": "1.0.0",
+  "description": "Full-stack blog platform with React.js frontend and Node.js/Express.js REST API",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "node --watch server/server.js",
+    "client": "npm run dev --prefix client",
+    "dev": "npm run server & npm run client",
+    "build": "npm run build --prefix client",
+    "install-all": "npm install && cd client && npm install"
+  },
+  "keywords": ["blog", "nodejs", "express", "react", "rest-api", "mern"],
+  "author": "Akshit Nalwaya",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "uuid": "^9.0.0"
+  }
+}
